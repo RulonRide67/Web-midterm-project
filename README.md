@@ -1,4 +1,5 @@
 # Web-midterm-project
+https://rulonride67.github.io/Web-midterm-project/
 Hotel Management System
 📘 Project Description
 
