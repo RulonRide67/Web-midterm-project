@@ -1,0 +1,65 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+}
+
+h1, h2, h3, h4 {
+  font-weight: 600;
+}
+
+section {
+  padding: 60px 0;
+}
+
+/* Navbar fix */
+.navbar-brand {
+  font-weight: bold;
+  letter-spacing: 1px;
+}
+
+/* Flexbox example */
+.hero-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* Booking page position example */
+.booking-section {
+  position: relative;
+}
+
+.decor-circle {
+  position: absolute;
+  width: 150px;
+  height: 150px;
+  background: #0d6efd;
+  border-radius: 50%;
+  right: 10%;
+  top: 10%;
+  opacity: 0.1;
+}
+
+/* Responsive Typography */
+@media (max-width: 992px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+  .hero-buttons {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  body {
+    font-size: 0.95rem;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+  nav .navbar-brand {
+    font-size: 1rem;
+  }
+}
